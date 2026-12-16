@@ -1,0 +1,12 @@
+SWYNEX TASK 01 - VALIDATION RUN LOG
+Command: python validate_logic.py
+
+T01 normal: expected=1, observed=1, result=PASS
+  Evidence: Output = 1
+T02 missing input: expected=INVALID, observed=INVALID, result=PASS
+  Evidence: Missing input_a rejected
+T03 constraint violation: expected=INVALID, observed=INVALID, result=PASS
+  Evidence: input_a=2 rejected
+
+OVERALL: PASS
+Note: These are Python logic/input-validation checks, not HDL simulation.
